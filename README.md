@@ -2,23 +2,23 @@
 
 # 
 
-# A hands-on cloud security engineering journal documenting AWS architecture, misconfiguration remediation, least-privilege IAM design, and SecOps detection takeaways from practical lab environments (\*\*TryHackMe — Defending AWS\*\*).
+# A hands-on cloud security engineering journal documenting AWS architecture, misconfiguration remediation, least-privilege IAM design, and SecOps detection takeaways from practical lab environments (TryHackMe — Defending AWS).
 
 # 
 
-# Each entry pairs a concise operational field story with the underlying AWS CLI checks, hardened policy configurations, and monitoring angles (\*\*CloudTrail\*\*, \*\*GuardDuty\*\*, and SIEM alerting).
+# Each entry pairs a concise operational field story with the underlying AWS CLI checks, hardened policy configurations, and monitoring angles (CloudTrail, GuardDuty, and SIEM alerting).
 
 # 
 
 # \## Focus Areas
 
-# \- \*\*Foundations \& CLI Operations:\*\* Caller identity verification (`STS`), credential profile precedence, and read-only cloud reconnaissance
+# \- Foundations \& CLI Operations: Caller identity verification (`STS`), credential profile precedence, and read-only cloud reconnaissance
 
-# \- \*\*Identity \& Access Management (IAM):\*\* Least-privilege policy scoping, access key lifecycle hygiene, and role trust boundaries
+# \- Identity \& Access Management (IAM): Least-privilege policy scoping, access key lifecycle hygiene, and role trust boundaries
 
-# \- \*\*Network \& Perimeter Defense:\*\* VPC segmentation, Security Groups, NACLs, and traffic visibility
+# \- Network \& Perimeter Defense: VPC segmentation, Security Groups, NACLs, and traffic visibility
 
-# \- \*\*Compute \& Storage Hardening:\*\* EC2 exposure reduction, IMDSv2 enforcement, S3 public access blocks, encryption, and access logging
+# \- Compute \& Storage Hardening: EC2 exposure reduction, IMDSv2 enforcement, S3 public access blocks, encryption, and access logging
 
 # 
 
@@ -52,7 +52,7 @@
 
 # \## Author
 
-# \*\*Shubhajit Saha\*\* — Senior Associate Vulnerability Assessment Specialist | Linux, Cloud Infrastructure, SIEM \& Vulnerability Management  
+# Shubhajit Saha — Senior Associate Vulnerability Assessment Specialist | Linux, Cloud Infrastructure, SIEM \& Vulnerability Management  
 
 # \[LinkedIn](https://www.linkedin.com/in/shubhajit-s)
 
